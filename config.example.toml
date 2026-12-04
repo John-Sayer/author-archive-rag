@@ -1,0 +1,45 @@
+# 复制为 config.toml 后修改。相对路径按本文件所在目录解析。
+
+[archive]
+# 语料库：需含 content 表，字段见 SCHEMA.md
+db = "demo/archive.sqlite"
+# 只索引这些作者的内容；留空表示全部
+author_ids = ["demo"]
+# 本地模型目录，下有 bge-m3/ 和 bge-reranker-v2-m3/
+models_dir = "models"
+# 索引输出目录
+index_dir = "index"
+
+[search]
+# 回答、提问类篇目的标题往往是别人的问题，默认不参与检索
+use_title = false
+# 作者自己起的标题，始终保留
+keep_title_types = ["article", "note"]
+top_k = 8
+pool = 30
+semantic = true
+rerank = true
+bm25 = true
+# 主题层：先用 build-topics 建好才生效
+topics = true
+# 少于这么多篇的主题不参与检索
+topic_min_size = 3
+# 是否使用 --propagate 补出来的 kNN 主题
+topic_use_knn = false
+# 已建好的伪查询版本，例如 ["title", "notitle"]；留空表示不用
+d2q_versions = []
+# 只用贴合度排前 70% 的伪查询
+d2q_keep = 0.7
+
+[llm]
+# doc2query 生成用；任意 OpenAI 兼容端点，本地或云端都行
+base_url = "http://127.0.0.1:1234/v1"
+model = ""
+# 密钥从这个环境变量读取；本地端点不需要就留空
+api_key_env = "ARCHIVE_RAG_API_KEY"
+workers = 4
+
+[privacy]
+# 默认记录查询，只写本机文件，便于回看和改进检索
+log_queries = true
+log_path = "logs/queries.jsonl"

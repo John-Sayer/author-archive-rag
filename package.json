@@ -1,0 +1,38 @@
+{
+  "name": "author-archive-rag",
+  "version": "1.0.0",
+  "description": "Local-first retrieval over a personal archive of one author's texts, with quote verification.",
+  "license": "Apache-2.0",
+  "bin": {
+    "author-archive-rag": "bin/archive-rag.js"
+  },
+  "files": [
+    "bin",
+    "src/**/*.py",
+    "scripts/download_models.py",
+    "scripts/install_skill.py",
+    "scripts/models.sha256",
+    "skill",
+    "demo/config.toml",
+    "demo/corpus",
+    "config.example.toml",
+    "pyproject.toml",
+    "SCHEMA.md",
+    "SCHEMA.en.md",
+    "CHANGELOG.md",
+    "CHANGELOG.en.md",
+    "CONTRIBUTING.md",
+    "CONTRIBUTING.zh.md",
+    "README.md",
+    "README.en.md",
+    "QUICKSTART.md",
+    "QUICKSTART.en.md",
+    "PRIVACY.md",
+    "PRIVACY.en.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

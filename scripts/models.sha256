@@ -1,0 +1,4 @@
+b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38  bge-m3/pytorch_model.bin
+21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08  bge-m3/tokenizer.json
+d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286  bge-reranker-v2-m3/model.safetensors
+69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15  bge-reranker-v2-m3/tokenizer.json

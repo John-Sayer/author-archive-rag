@@ -1,0 +1,14 @@
+author-archive-rag
+Copyright 2026 the author-archive-rag authors
+
+This product includes software developed by third parties:
+
+- BAAI/bge-m3 and BAAI/bge-reranker-v2-m3 (MIT License), downloaded separately by the user; not redistributed here.
+- sentence-transformers (Apache-2.0), https://github.com/UKPLab/sentence-transformers
+- PyTorch (BSD-3-Clause), https://pytorch.org
+- jieba (MIT), https://github.com/fxsjy/jieba
+- rank_bm25 (Apache-2.0), https://github.com/dorianbrown/rank_bm25
+- NumPy (BSD-3-Clause), https://numpy.org
+
+The demo corpus under demo/corpus/ is original text written for this repository
+and is licensed under CC BY 4.0.

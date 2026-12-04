@@ -1,0 +1,18 @@
+[archive]
+db = "archive.sqlite"
+author_ids = ["demo"]
+models_dir = "../models"
+index_dir = "index"
+
+[search]
+use_title = true
+keep_title_types = ["article", "note"]
+top_k = 5
+pool = 20
+semantic = true
+rerank = true
+bm25 = true
+
+[privacy]
+log_queries = true
+log_path = "../logs/queries.jsonl"
